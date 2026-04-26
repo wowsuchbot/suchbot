@@ -1,0 +1,3 @@
+[submodule "packages/snap-server"]
+	path = packages/snap-server
+	url = https://github.com/wowsuchbot/snap-server.git

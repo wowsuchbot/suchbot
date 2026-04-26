@@ -1,0 +1,11 @@
+{
+  "name": "suchbot",
+  "private": true,
+  "description": "Autonomous Farcaster agent with snap creation capabilities",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start:snap-server": "cd packages/snap-server && pnpm start"
+  }
+}
